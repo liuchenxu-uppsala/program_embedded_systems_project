@@ -1,0 +1,7 @@
+config SS49E
+    bool "SS49E Hall Effect Sensor"
+    default y
+    depends on DT_HAS_HONEYWELL_SS49E_ENABLED
+    select ADC
+    help
+      Enable driver for the Honeywell SS49E Hall Effect Sensor.

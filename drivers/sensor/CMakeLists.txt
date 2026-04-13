@@ -1,0 +1,1 @@
+add_subdirectory_ifdef(CONFIG_SS49E ss49e)
