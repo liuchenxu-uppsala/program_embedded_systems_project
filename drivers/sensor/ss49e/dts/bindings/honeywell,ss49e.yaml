@@ -1,7 +1,0 @@
-description: Honeywell SS49E Analog Hall Effect Sensor
-compatible: "honeywell,ss49e"
-include: sensor-device.yaml
-properties:
-  io-channels:
-    type: phandle-array
-    required: true
